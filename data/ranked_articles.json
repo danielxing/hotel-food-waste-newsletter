@@ -1,23 +1,139 @@
 {
-  "ranked_at": "2025-11-13T20:57:26.896942",
-  "article_count": 1,
+  "ranked_at": "2025-11-13T13:18:30.603137",
+  "article_count": 7,
   "articles": [
     {
-      "title": "如何应对“黑市”高价收地沟油",
-      "description": "<a href=\"\">有偿回收“地沟油”并不能完全杜绝非法交易。有媒体报道称,武汉每天能够产生1400吨餐厨垃圾,但环保回收不到100吨,大量餐厨垃圾仍流入“黑市”。对于上述“价格差”,省法制办有关负责人表示,“废弃油脂的回收费用要通过省物价部门核定,举行听证会后,才能最终确定。</a>",
-      "link": "",
-      "published": "2025-11-13T20:57:21.930857",
+      "title": "AI Technology Helps Restaurants Track and Reduce Food Waste",
+      "description": "New artificial intelligence systems are helping restaurant chains monitor food waste in real-time, leading to 30% reduction in discarded meals and significant cost savings.",
+      "link": "https://example.com/ai-restaurant-food-waste",
+      "published": "2025-11-12T14:20:00",
+      "source_name": "BBC - Science & Environment",
+      "source_category": "international",
+      "language": "en",
+      "matched_keywords": [
+        "restaurant food waste",
+        "food waste",
+        "waste reduction"
+      ],
+      "author": "Michael Chen",
+      "total_score": 4.6,
+      "keyword_score": 3.0,
+      "recency_score": 6.0,
+      "source_score": 5.0
+    },
+    {
+      "title": "全国酒店餐饮业食物浪费率下降20%",
+      "description": "根据最新统计数据，通过实施严格的食物浪费管理制度和智能点餐系统，全国酒店餐饮业的食物浪费率较去年同期下降了20%。",
+      "link": "https://example.com/china-hotel-waste-reduction",
+      "published": "2025-11-12T08:15:00",
       "source_name": "新华网 - 环保频道",
       "source_category": "chinese",
       "language": "zh",
       "matched_keywords": [
-        "餐厨垃圾"
+        "餐饮浪费",
+        "酒店浪费",
+        "减少浪费"
       ],
-      "author": "www.xinhuanet.com",
-      "total_score": 5.4,
-      "keyword_score": 1.0,
-      "recency_score": 10.0,
+      "author": "李明",
+      "total_score": 3.8,
+      "keyword_score": 3.0,
+      "recency_score": 4.0,
       "source_score": 5.0
+    },
+    {
+      "title": "Luxury Hotels Pledge to Cut Food Waste by 50% by 2030",
+      "description": "A coalition of luxury hotel chains has announced ambitious targets to reduce food waste by half within the next five years, implementing AI-powered tracking systems and donating surplus meals to local communities.",
+      "link": "https://example.com/luxury-hotels-food-waste-pledge",
+      "published": "2025-11-12T10:30:00",
+      "source_name": "The Guardian - Environment",
+      "source_category": "international",
+      "language": "en",
+      "matched_keywords": [
+        "food waste",
+        "hotel food waste",
+        "reduce food waste"
+      ],
+      "author": "Sarah Johnson",
+      "total_score": 3.8,
+      "keyword_score": 3.0,
+      "recency_score": 4.0,
+      "source_score": 5.0
+    },
+    {
+      "title": "New Study Shows Hotel Breakfast Buffets Account for 40% of Food Waste",
+      "description": "A groundbreaking research study reveals that breakfast buffets in hotels contribute to nearly 40% of total food waste, prompting industry leaders to reconsider traditional all-you-can-eat models.",
+      "link": "https://example.com/hotel-breakfast-buffet-waste-study",
+      "published": "2025-11-11T16:45:00",
+      "source_name": "ScienceDaily - Environment",
+      "source_category": "academic",
+      "language": "en",
+      "matched_keywords": [
+        "food waste",
+        "hotel food waste"
+      ],
+      "author": "Dr. Emma Williams",
+      "total_score": 3.7,
+      "keyword_score": 2.0,
+      "recency_score": 4.0,
+      "source_score": 6.5
+    },
+    {
+      "title": "零浪费理念在中国酒店业兴起",
+      "description": "越来越多的中国酒店开始采用零浪费理念，通过厨余垃圾堆肥、食物回收和智能备餐系统，实现可持续发展目标。",
+      "link": "https://example.com/zero-waste-china-hotels",
+      "published": "2025-11-10T15:20:00",
+      "source_name": "新华网 - 环保频道",
+      "source_category": "chinese",
+      "language": "zh",
+      "matched_keywords": [
+        "零浪费",
+        "可持续餐饮",
+        "厨余垃圾",
+        "食物回收"
+      ],
+      "author": "王芳",
+      "total_score": 3.4,
+      "keyword_score": 4.0,
+      "recency_score": 2.0,
+      "source_score": 5.0
+    },
+    {
+      "title": "New Research Links Hotel Food Waste to Climate Change Impact",
+      "description": "Comprehensive study demonstrates that reducing food waste in the hospitality sector could significantly lower greenhouse gas emissions equivalent to taking millions of cars off the road.",
+      "link": "https://example.com/hotel-food-waste-climate-research",
+      "published": "2025-11-09T11:00:00",
+      "source_name": "ScienceDaily - Environment",
+      "source_category": "academic",
+      "language": "en",
+      "matched_keywords": [
+        "hotel food waste",
+        "food waste",
+        "sustainable food"
+      ],
+      "author": "Dr. Patricia Martinez",
+      "total_score": 3.3,
+      "keyword_score": 3.0,
+      "recency_score": 2.0,
+      "source_score": 6.5
+    },
+    {
+      "title": "Restaurant Chain Partners with Food Banks to Donate Surplus Meals",
+      "description": "Major restaurant chain announces partnership with regional food banks, committing to donate all surplus prepared meals instead of disposal, potentially helping thousands of families.",
+      "link": "https://example.com/restaurant-food-bank-partnership",
+      "published": "2025-11-11T11:30:00",
+      "source_name": "Restaurant Business Online",
+      "source_category": "industry",
+      "language": "en",
+      "matched_keywords": [
+        "food donation",
+        "surplus food",
+        "food waste"
+      ],
+      "author": "James Rodriguez",
+      "total_score": 3.2,
+      "keyword_score": 3.0,
+      "recency_score": 2.0,
+      "source_score": 6.0
     }
   ]
 }
