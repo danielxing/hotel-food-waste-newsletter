@@ -1,0 +1,75 @@
+name: Daily Hotel Food Waste Newsletter
+
+on:
+  schedule:
+    # Run every day at 10:00 UTC (18:00 Beijing Time / 6:00 PM)
+    - cron: '0 10 * * *'
+
+  # Allow manual triggering
+  workflow_dispatch:
+
+jobs:
+  generate-and-send:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cache dependencies
+        uses: actions/cache@v3
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+          restore-keys: |
+            ${{ runner.os }}-pip-
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Fetch news from RSS feeds
+        run: |
+          echo "🍽️ Fetching hotel food waste news..."
+          python fetch_news.py
+
+      - name: Rank and select articles
+        run: |
+          echo "📊 Ranking articles..."
+          python rank_content.py
+
+      - name: Generate newsletter
+        run: |
+          echo "📰 Generating newsletter..."
+          python generate_newsletter.py
+
+      - name: Send newsletter email
+        env:
+          EMAIL_USERNAME: ${{ secrets.EMAIL_USERNAME }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          GITHUB_ACTIONS: true
+        run: |
+          echo "📧 Sending newsletter via email..."
+          python send_email.py
+
+      - name: Upload newsletter artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: newsletter-${{ github.run_number }}
+          path: output/newsletter-*.html
+          retention-days: 30
+
+      - name: Commit and push newsletter (optional)
+        if: success()
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add output/ data/ || true
+          git diff --quiet && git diff --staged --quiet || (git commit -m "📰 Daily newsletter $(date +'%Y-%m-%d')" && git push) || true

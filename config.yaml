@@ -1,0 +1,150 @@
+# Hotel Food Waste Newsletter Configuration
+
+# RSS News Sources
+rss_sources:
+  # International mainstream media
+  - name: "The Guardian - Environment"
+    url: "https://www.theguardian.com/environment/rss"
+    language: "en"
+    category: "international"
+
+  - name: "The Guardian - Food Waste"
+    url: "https://www.theguardian.com/environment/food-waste/rss"
+    language: "en"
+    category: "international"
+
+  - name: "BBC - Science & Environment"
+    url: "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+    language: "en"
+    category: "international"
+
+  # Reuters RSS requires authentication, commented out for now
+  # - name: "Reuters - Sustainability"
+  #   url: "https://www.reuters.com/arcio/rss/article/sustainability"
+  #   language: "en"
+  #   category: "international"
+
+  # Industry media
+  - name: "Hospitality Net"
+    url: "https://www.hospitalitynet.org/list/rss/158000110/latest-news.xml"
+    language: "en"
+    category: "industry"
+
+  - name: "Hotel Management"
+    url: "https://www.hotelmanagement.net/rss.xml"
+    language: "en"
+    category: "industry"
+
+  - name: "Restaurant Business Online"
+    url: "https://www.restaurantbusinessonline.com/rss.xml"
+    language: "en"
+    category: "industry"
+
+  - name: "Food Service Director"
+    url: "https://www.foodservicedirector.com/rss.xml"
+    language: "en"
+    category: "industry"
+
+  # Chinese media
+  - name: "新华网 - 环保频道"
+    url: "http://www.xinhuanet.com/food/news_food.xml"
+    language: "zh"
+    category: "chinese"
+
+  # 人民网 RSS feed URL may have changed, commented out for now
+  # - name: "人民网 - 食品频道"
+  #   url: "http://shipin.people.com.cn/rss/shipin.xml"
+  #   language: "zh"
+  #   category: "chinese"
+
+  # Academic and research
+  - name: "ScienceDaily - Environment"
+    url: "https://www.sciencedaily.com/rss/earth_climate/environmental_issues.xml"
+    language: "en"
+    category: "academic"
+
+# Keywords for filtering (case-insensitive)
+keywords:
+  # English keywords
+  english:
+    - "food waste"
+    - "food wastage"
+    - "hotel food waste"
+    - "restaurant food waste"
+    - "hospitality food waste"
+    - "reduce food waste"
+    - "food loss"
+    - "sustainable food"
+    - "food sustainability"
+    - "zero waste"
+    - "waste reduction"
+    - "food recovery"
+    - "surplus food"
+    - "food donation"
+    - "composting"
+    - "hotel sustainability"
+    - "restaurant sustainability"
+    - "hospitality sustainability"
+
+  # Chinese keywords
+  chinese:
+    - "食物浪费"
+    - "食品浪费"
+    - "粮食浪费"
+    - "餐饮浪费"
+    - "酒店浪费"
+    - "厨余垃圾"
+    - "减少浪费"
+    - "光盘行动"
+    - "可持续餐饮"
+    - "餐厨垃圾"
+    - "食物回收"
+    - "剩余食物"
+
+# Ranking configuration
+ranking:
+  # Weight factors for scoring
+  recency_weight: 0.40      # How recent the article is
+  keyword_weight: 0.40      # How many/important keywords matched
+  source_weight: 0.20       # Source reliability/category
+
+  # Keyword scoring (points per match)
+  keyword_scores:
+    primary: 3.0            # Core keywords like "hotel food waste"
+    secondary: 2.0          # Related keywords like "sustainability"
+    general: 1.0            # General keywords like "waste"
+
+  # Source category weights
+  source_weights:
+    industry: 1.2           # Industry sources get boost
+    international: 1.0      # Mainstream media
+    academic: 1.3           # Academic sources get highest boost
+    chinese: 1.0            # Chinese media
+
+# Newsletter configuration
+newsletter:
+  top_count: 7              # Number of top articles to include (5-7)
+  lookback_days: 7          # Days to look back for news (increased for more articles)
+  title: "酒店餐饮食物浪费日报 | Hotel Food Waste Daily"
+
+  # Theme colors
+  theme:
+    primary: '#2ecc71'      # Green (sustainability theme)
+    secondary: '#27ae60'    # Dark green
+    accent: '#f39c12'       # Orange accent
+    background: '#f7fafc'   # Light gray
+    text: '#2d3748'         # Dark gray
+
+  # Category display names
+  categories:
+    international: "🌍 国际新闻 | International News"
+    industry: "🏨 行业动态 | Industry Updates"
+    chinese: "🇨🇳 中文新闻 | Chinese News"
+    academic: "📊 研究报告 | Research & Reports"
+
+# Email configuration
+email:
+  enabled: true
+  to_address: "danielxing.cn@gmail.com"
+  from_name: "Hotel Food Waste Newsletter"
+  subject_prefix: "🍽️ 酒店餐饮食物浪费日报"
