@@ -1,11 +1,12 @@
 name: Daily Hotel Food Waste Newsletter
 
 on:
-  schedule:
-    # Run every day at 10:00 UTC (18:00 Beijing Time / 6:00 PM)
-    - cron: '0 10 * * *'
+  # PAUSED: Schedule disabled - quality needs improvement
+  # schedule:
+  #   # Run every day at 10:00 UTC (18:00 Beijing Time / 6:00 PM)
+  #   - cron: '0 10 * * *'
 
-  # Allow manual triggering
+  # Allow manual triggering only
   workflow_dispatch:
 
 jobs:
